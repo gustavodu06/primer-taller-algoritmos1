@@ -1,5 +1,5 @@
 alones = float(input())
-
+#Este es un comentario
 while galones > 0:
     kilometros_recorridos = float(input())
     octanaje = int(input())
